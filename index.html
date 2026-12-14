@@ -28,10 +28,10 @@
     background:var(--card); background-clip:padding-box;
     border:32px solid transparent;
     border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cpath d='M16 10C19 10 21 6 24 6C27 6 29 10 32 10A6 6 0 0 1 38 16C38 19 42 21 42 24C42 27 38 29 38 32A6 6 0 0 1 32 38C29 38 27 42 24 42C21 42 19 38 16 38A6 6 0 0 1 10 32C10 29 6 27 6 24C6 21 10 19 10 16A6 6 0 0 1 16 10Z' fill='%23FFF8F4' stroke='%23F7C6CE' stroke-width='6'/%3E%3Cpath d='M16 10C19 10 21 6 24 6C27 6 29 10 32 10A6 6 0 0 1 38 16C38 19 42 21 42 24C42 27 38 29 38 32A6 6 0 0 1 32 38C29 38 27 42 24 42C21 42 19 38 16 38A6 6 0 0 1 10 32C10 29 6 27 6 24C6 21 10 19 10 16A6 6 0 0 1 16 10Z' fill='none' stroke='%23E8909E' stroke-width='2'/%3E%3C/svg%3E") 16 round;
-    padding:34px 22px 175px;
+    padding:34px 22px 205px;
     text-align:center;
   }
-  .bow{position:absolute; left:50%; top:-74px; width:230px; transform:translateX(-50%); z-index:2; filter:drop-shadow(0 3px 0 rgba(217,112,127,.18))}
+  .bow{position:absolute; left:50%; top:-62px; width:300px; height:auto; transform:translateX(-50%); z-index:2}
   .spark{position:absolute; width:22px; height:22px; pointer-events:none; animation:twinkle 2.8s ease-in-out infinite}
   .spark.sm{width:14px;height:14px}
   @keyframes twinkle{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.72);opacity:.65}}
@@ -126,20 +126,20 @@
   .cal .o{background:#fff; color:var(--wine); border:2.5px solid var(--pink)}
   .again{background:none; border:none; font:inherit; font-weight:800; color:var(--pink-deep); text-decoration:underline; cursor:pointer; font-size:14px}
 
-  .deco{position:absolute; bottom:-8px; pointer-events:none}
-  .cake{left:-6px; width:128px}
-  .cat{right:-10px; width:170px}
-  .bubble{position:absolute; right:146px; bottom:104px; width:44px; animation:float 3s ease-in-out infinite}
+  .deco{position:absolute; bottom:-6px; pointer-events:none; height:auto}
+  .cake{left:-8px; width:140px}
+  .cat{right:-12px; width:165px}
+  .bubble{position:absolute; right:150px; bottom:150px; width:44px; animation:float 3s ease-in-out infinite}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
   .testbar{max-width:560px; margin:-30px auto 70px; background:#FFF3C9; border:2px dashed var(--gold-line); color:#7A5410; border-radius:14px; padding:8px 14px; font-size:13px; text-align:center}
 
   @media (max-width:420px){
     body{padding-top:48px}
-    .card{padding:28px 12px 130px; border-width:26px}
-    .bow{width:190px; top:-62px}
+    .card{padding:28px 12px 180px; border-width:26px}
+    .bow{width:240px; top:-52px}
     .place{font-size:15.5px}
     .deadline{font-size:16.5px; padding:10px 16px}
-    .cat{width:140px} .cake{width:104px} .bubble{right:120px; bottom:96px; width:38px}
+    .cat{width:140px} .cake{width:112px} .bubble{right:124px; bottom:128px; width:36px}
   }
 </style>
 </head>
@@ -149,15 +149,7 @@
 
 <main class="card">
   <!-- laço -->
-  <svg class="bow" viewBox="0 0 240 124" aria-hidden="true">
-    <path d="M112 62 L66 114 L86 107 L94 122 L124 68Z" fill="#F7C6CE" stroke="#D9707F" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M128 62 L174 114 L154 107 L146 122 L116 68Z" fill="#F7C6CE" stroke="#D9707F" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M120 54 C96 18 42 6 30 34 C22 56 70 72 120 62Z" fill="#F7C6CE" stroke="#D9707F" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M120 54 C144 18 198 6 210 34 C218 56 170 72 120 62Z" fill="#F7C6CE" stroke="#D9707F" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M110 55 C92 34 58 26 46 38" fill="none" stroke="#EB9FAC" stroke-width="3" stroke-linecap="round"/>
-    <path d="M130 55 C148 34 182 26 194 38" fill="none" stroke="#EB9FAC" stroke-width="3" stroke-linecap="round"/>
-    <rect x="105" y="44" width="30" height="26" rx="11" fill="#F2AEB9" stroke="#D9707F" stroke-width="3"/>
-  </svg>
+  <img class="bow" src="img/laco.webp" alt="" width="600" height="211">
 
   <!-- brilhinhos -->
   <svg class="spark" style="left:8px;top:22px" viewBox="-12 -12 24 24"><use href="#star"/></svg>
@@ -268,16 +260,7 @@
   </section>
 
   <!-- fatia de bolo -->
-  <svg class="deco cake" viewBox="0 0 160 140" aria-hidden="true">
-    <ellipse cx="78" cy="124" rx="70" ry="12" fill="#fff" stroke="#E8A3AD" stroke-width="3"/>
-    <path d="M22 116 L22 74 L132 56 L132 100Z" fill="#FDE6B2" stroke="#8E2F3C" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M22 96 Q35 88 48 94 T74 90 T100 86 T132 78" fill="none" stroke="#F28CA0" stroke-width="7" stroke-linecap="round"/>
-    <path d="M22 74 L132 56 L64 44Z" fill="#fff" stroke="#8E2F3C" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M22 74 Q30 82 38 74 Q46 80 54 71" fill="none" stroke="#8E2F3C" stroke-width="3" stroke-linecap="round"/>
-    <path d="M62 44 C50 40 52 22 64 24 C76 22 78 40 66 44Z" fill="#E9506A" stroke="#8E2F3C" stroke-width="2.5"/>
-    <path d="M58 24 L64 16 L66 24 L74 20 L70 27Z" fill="#6DBF73" stroke="#3E7D45" stroke-width="2" stroke-linejoin="round"/>
-    <g fill="#FBE3A0"><circle cx="60" cy="32" r="1.4"/><circle cx="68" cy="34" r="1.4"/><circle cx="62" cy="38" r="1.4"/></g>
-  </svg>
+  <img class="deco cake" src="img/bolo.webp" alt="" width="500" height="425">
 
   <!-- balãozinho de coração -->
   <svg class="bubble" viewBox="0 0 44 40" aria-hidden="true">
@@ -285,28 +268,8 @@
     <path d="M22 25 C22 25 14 20 14 15.5 A3.8 3.8 0 0 1 22 14 A3.8 3.8 0 0 1 30 15.5 C30 20 22 25 22 25Z" fill="#EE6F86"/>
   </svg>
 
-  <!-- gatinho de chapéu de festa -->
-  <svg class="deco cat" viewBox="0 0 200 190" aria-hidden="true">
-    <defs><clipPath id="hatClip"><path d="M80 70 L106 10 L130 70Z"/></clipPath></defs>
-    <ellipse cx="108" cy="176" rx="74" ry="22" fill="#fff" stroke="#8E2F3C" stroke-width="3"/>
-    <path d="M40 104 L44 46 L86 76Z" fill="#fff" stroke="#8E2F3C" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M50 92 L52 60 L74 78Z" fill="#F9C6CE"/>
-    <path d="M160 104 L156 46 L114 76Z" fill="#fff" stroke="#8E2F3C" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M150 92 L148 60 L126 78Z" fill="#F9C6CE"/>
-    <ellipse cx="100" cy="124" rx="70" ry="54" fill="#fff" stroke="#8E2F3C" stroke-width="3"/>
-    <path d="M80 70 L106 10 L130 70Z" fill="#F7C6CE"/>
-    <g clip-path="url(#hatClip)" stroke="#EE8A9C" stroke-width="7"><path d="M70 60 L140 40"/><path d="M70 82 L140 62"/><path d="M70 38 L140 18"/></g>
-    <path d="M80 70 L106 10 L130 70Z" fill="none" stroke="#8E2F3C" stroke-width="3" stroke-linejoin="round"/>
-    <circle cx="106" cy="10" r="9" fill="#FFF1CC" stroke="#C98A2B" stroke-width="2.5"/>
-    <path d="M68 122 Q77 111 86 122" fill="none" stroke="#8E2F3C" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M114 122 Q123 111 132 122" fill="none" stroke="#8E2F3C" stroke-width="3.5" stroke-linecap="round"/>
-    <ellipse cx="60" cy="138" rx="11" ry="6.5" fill="#F8B4C0" opacity=".8"/>
-    <ellipse cx="140" cy="138" rx="11" ry="6.5" fill="#F8B4C0" opacity=".8"/>
-    <path d="M92 134 Q96 140 100 134 Q104 140 108 134" fill="none" stroke="#8E2F3C" stroke-width="2.6" stroke-linecap="round"/>
-    <g stroke="#8E2F3C" stroke-width="2.2" stroke-linecap="round"><path d="M34 128 L12 124"/><path d="M34 136 L14 141"/><path d="M166 128 L188 124"/><path d="M166 136 L186 141"/></g>
-    <path d="M58 172 Q66 160 76 170" fill="none" stroke="#8E2F3C" stroke-width="3" stroke-linecap="round"/>
-    <path d="M126 170 Q136 160 144 172" fill="none" stroke="#8E2F3C" stroke-width="3" stroke-linecap="round"/>
-  </svg>
+  <!-- gatinho com presente -->
+  <img class="deco cat" src="img/gatinho.webp" alt="" width="500" height="567">
 </main>
 
 <svg width="0" height="0" style="position:absolute">
